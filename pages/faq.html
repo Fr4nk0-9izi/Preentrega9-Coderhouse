@@ -3,7 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>FAQ | Maquetado Web</title>
+    <title>Preguntas Frecuentes sobre Maquetado Web y Diseño | Estudio Web</title>
+    <meta name="description" content="Resolvemos dudas frecuentes sobre tecnologías de maquetado web, proceso de desarrollo frontend, accesibilidad, SEO y diseño responsivo.">
     <!-- Preconnect con Google Fonts para reducir la latencia-->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -38,50 +39,52 @@
             </nav>
         </div>
         
-        <img src="../assets/img/codigo.png" alt="Imagen de logo con html y css" class="logo-header">
+        <img src="../assets/img/logo-estudio-maquetado-web.png" alt="Logotipo del estudio con símbolos de HTML y CSS" class="logo-header">
     </header>
 
     <main>
-        <h2>Preguntas Frecuentes</h2>
-        <!-- Carousel de Bootstrap -->
-        <div id="faqCarousel" class="carousel slide" data-bs-ride="carousel">
-            <!-- Indicadores -->
-            <div class="carousel-indicators">
-                <button type="button" data-bs-target="#faqCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
-                <button type="button" data-bs-target="#faqCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
-                <button type="button" data-bs-target="#faqCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+        <h2>Preguntas Frecuentes sobre Maquetado y Desarrollo Web</h2>
+        <section aria-label="Preguntas frecuentes">
+            <!-- Carousel de Bootstrap -->
+            <div id="faqCarousel" class="carousel slide" data-bs-ride="carousel">
+                <!-- Indicadores -->
+                <div class="carousel-indicators">
+                    <button type="button" data-bs-target="#faqCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                    <button type="button" data-bs-target="#faqCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                    <button type="button" data-bs-target="#faqCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+                </div>
+                <!-- Slides -->
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <div class="carousel-content">
+                            <h3>¿Qué tecnologías utilizan para el desarrollo de los sitios web?</h3>
+                            <p>Trabajamos con tecnologías core estándar de la industria: HTML5 semántico para una correcta accesibilidad y SEO, y CSS3 avanzado implementando variables personalizadas, arquitectura escalable y un diseño responsivo adaptable a cualquier pantalla.</p>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <div class="carousel-content">
+                            <h3>¿Cómo es el proceso de maquetación y diseño de un proyecto?</h3>
+                            <p>El proceso comienza analizando los requerimientos y la identidad visual deseada. A partir de ahí, estructuramos el maquetado base, optimizamos los estilos globales y construimos componentes modulares y limpios.</p>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <div class="carousel-content">
+                            <h3>¿Los sitios web se adaptan a dispositivos móviles?</h3>
+                            <p>Absolutamente. Todo el desarrollo se realiza utilizando unidades relativas, porcentajes y diseño responsivo, garantizando una experiencia visual óptima tanto en computadoras como en celulares o tablets.</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Controles -->
+                <button class="carousel-control-prev" type="button" data-bs-target="#faqCarousel" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Anterior</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#faqCarousel" data-bs-slide="next">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Siguiente</span>
+                </button>
             </div>
-            <!-- Slides -->
-            <div class="carousel-inner">
-                <div class="carousel-item active">
-                    <div class="carousel-content">
-                        <h3>¿Qué tecnologías utilizan para el desarrollo de los sitios web?</h3>
-                        <p>Trabajamos con tecnologías core estándar de la industria: HTML5 semántico para una correcta accesibilidad y SEO, y CSS3 avanzado implementando variables personalizadas, arquitectura escalable y un diseño responsivo adaptable a cualquier pantalla.</p>
-                    </div>
-                </div>
-                <div class="carousel-item">
-                    <div class="carousel-content">
-                        <h3>¿Cómo es el proceso de maquetación y diseño de un proyecto?</h3>
-                        <p>El proceso comienza analizando los requerimientos y la identidad visual deseada. A partir de ahí, estructuramos el maquetado base, optimizamos los estilos globales y construimos componentes modulares y limpios.</p>
-                    </div>
-                </div>
-                <div class="carousel-item">
-                    <div class="carousel-content">
-                        <h3>¿Los sitios web se adaptan a dispositivos móviles?</h3>
-                        <p>Absolutamente. Todo el desarrollo se realiza utilizando unidades relativas, porcentajes y diseño responsivo, garantizando una experiencia visual óptima tanto en computadoras como en celulares o tablets.</p>
-                    </div>
-                </div>
-            </div>
-            <!-- Controles -->
-            <button class="carousel-control-prev" type="button" data-bs-target="#faqCarousel" data-bs-slide="prev">
-                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
-                <span class="visually-hidden">Anterior</span>
-            </button>
-            <button class="carousel-control-next" type="button" data-bs-target="#faqCarousel" data-bs-slide="next">
-                <span class="carousel-control-next-icon" aria-hidden="true"></span>
-                <span class="visually-hidden">Siguiente</span>
-            </button>
-        </div>
+        </section>
     </main>
     <footer>
         <div class="footer-content">
