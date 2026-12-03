@@ -1,0 +1,48 @@
+@use "../utilities/variables" as *;
+
+// Fondo, espaciado y estructura general del encabezado
+header {
+    background-image: linear-gradient(45deg, $color-gradient-dark, $color-gradient-light), url("../assets/img/headerbg.jpg");
+    background-blend-mode: multiply;
+    padding: 1.5rem 1rem;
+    margin: 0 0 1.5rem 0;
+}
+
+// Contenedor principal en columna para disposición mobile-first
+.header-principal {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+}
+
+// Tamaño máximo del logotipo conservando su proporción original
+.logo-header {
+    max-width: 130px;
+    height: auto;
+}
+
+.header-principal {
+  @media (min-width: 768px) {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+
+    .panelnav {
+      gap: 1rem;
+    }
+
+    .ulnav {
+      flex-direction: row;
+      width: 100%;
+      justify-content: flex-start;
+    }
+  }
+}
+
+  @media (min-width: 1024px) {
+    header h1 {
+      margin-left: 2rem;
+    }
+}

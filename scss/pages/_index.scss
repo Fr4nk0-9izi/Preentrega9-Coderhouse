@@ -1,0 +1,68 @@
+@use "../utilities/variables" as *;
+@use "../utilities/mixins" as *;
+
+// Grilla principal de index.html en una columna para vista mobile-first
+.index-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+    padding: 1rem;
+    width: 100%;
+
+    // Comportamiento flex vertical dentro de cada section de la grilla
+    section {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: flex-start;
+        padding: 1.5rem;
+    }
+
+    // Centrado de contenido y texto en las secciones 1 y 4
+    .section1,
+    .section4 {
+        align-items: center;
+        text-align: center;
+    }
+}
+
+.link-destacado {
+  display: inline-block;
+  color: $color-secondary;
+  text-decoration: none;
+
+  @include efecto-enlace-suave($color-text-main, 4px);
+}
+
+/* --- BREAKPOINT DESKTOP (1024px) --- */
+@include desktop {
+  .index-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-areas:
+      "section1 section1"
+      "section2 section3"
+      "section4 section4";
+    gap: 0;
+
+    .section1 {
+      grid-area: section1;
+      margin-bottom: 0;
+    }
+
+    .section2 {
+      grid-area: section2;
+      margin-right: 0.25rem;
+    }
+
+    .section3 {
+      grid-area: section3;
+      margin-left: 0.25rem;
+    }
+
+    .section4 {
+      grid-area: section4;
+      margin-top: 0;
+    }
+  }
+}

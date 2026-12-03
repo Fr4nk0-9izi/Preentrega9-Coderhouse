@@ -1,0 +1,23 @@
+@use "../utilities/variables" as *;
+
+*,
+*::before,
+*::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+// Configuración general del lienzo y fondo
+body {
+    background-color: $color-primary;
+    background-image: url("../assets/img/bg2.jpg");
+    background-blend-mode: multiply;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    min-height: 100vh;
+    min-width: 100%;
+    padding: 2%;
+}

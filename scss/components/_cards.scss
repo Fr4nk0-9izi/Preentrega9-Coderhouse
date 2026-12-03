@@ -1,0 +1,16 @@
+@use "../utilities/variables" as *;
+@use "../base/placeholders" as *;
+
+.project-card,
+.card-servicios,
+.card.card-grunge {
+  background-color: $color-box-bg;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+// Imágenes dentro de tarjetas
+.card-imagen img {
+  max-width: 100%;
+  height: auto;
+  @extend %radio-base;
+}

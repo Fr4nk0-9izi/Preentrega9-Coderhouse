@@ -1,0 +1,33 @@
+@use "../utilities/variables" as *;
+@use "../utilities/mixins" as *;
+
+// Botón hamburguesa con contraste sobre el fondo
+.boton-menu {
+    --bs-navbar-color: $color-h1;
+    background-color: $color-box-bg;
+    border: var(--bs-border-width) $color-h1;
+}
+
+// Enlaces y variables de personalización de la barra de navegación
+.mi-navbar-links {
+  display: flex;
+  flex-wrap: wrap;
+  width: 85%;
+  justify-content: space-around;
+  margin-left: 1rem;
+  --bs-navbar-toggler-icon-bg: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba%28255, 255, 255, 0.55%29' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
+
+  .nav-link {
+    @include efecto-enlace-suave($color-text-main, 0px);
+  }
+}
+
+// Apila en columna la navegación en pantallas de hasta 768px
+@include tablet {
+    .navegacion {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        width: 100%;
+    }
+}

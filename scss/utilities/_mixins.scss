@@ -1,0 +1,23 @@
+@mixin tablet {
+  @media (min-width: 768px) {
+    @content;
+  }
+}
+
+@mixin desktop {
+  @media (min-width: 1024px) {
+    @content;
+  }
+}
+
+@mixin efecto-enlace-suave($color-hover, $desplazamiento-x: 0px, $duracion: 0.25s) {
+  transition: color $duracion ease-out, transform $duracion ease-out, text-decoration-color $duracion ease-out;
+
+  &:hover,
+  &:focus-visible {
+    color: $color-hover;
+    text-decoration: underline;
+    text-underline-offset: 0.25em;
+    transform: translateX($desplazamiento-x);
+  }
+}

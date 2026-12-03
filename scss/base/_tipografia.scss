@@ -1,0 +1,38 @@
+@use "../utilities/variables" as *;
+
+body {
+    font-family: "Poppins", sans-serif;
+    font-size: 1rem;
+    font-weight: 400;
+    color: $color-text-main;
+}
+
+// Título principal escalable y centrado
+h1 {
+    font-size: clamp(2rem, 8vw, 2.9rem);
+    line-height: 1.1;
+    color: $color-h1;
+    text-align: center;
+}
+
+// Subtítulos de sección destacados con subrayado en color secundario
+h2 {
+    color: $color-secondary;
+    font-size: 2rem;
+    font-weight: 700;
+    line-height: 1.5;
+    text-decoration: underline;
+    text-decoration-color: $color-secondary;
+    text-decoration-thickness: 0.25rem;
+}
+
+// Espacio inferior para separar el subtítulo h3 del contenido que sigue
+h3 {
+    margin-bottom: 0.5rem;
+}
+
+// Párrafos con buena lectura y separación vertical entre bloques de texto
+p {
+    line-height: 1.6;
+    margin-bottom: 1rem;
+}

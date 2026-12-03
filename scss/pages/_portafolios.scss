@@ -1,0 +1,53 @@
+@use "../utilities/variables" as *;
+@use "../utilities/mixins" as *;
+@use "../base/placeholders" as *;
+@use "../base/animations" as *;
+
+// Contenedor general de tarjetas de proyecto
+.project-container {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    gap: 1rem;
+    border-radius: 0.5rem;
+    margin: 20px 10px;
+}
+
+// Tarjeta individual de proyecto
+.project-card {
+    animation: tarjetaEntrada3d 0.75s cubic-bezier(0.22, 1, 0.36, 1) both;
+    transform-style: preserve-3d;
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    align-items: center;
+    flex: 1 1 30%;
+    margin: 0 0 20px 0;
+    padding: 15px;
+    @extend %radio-base;
+    .project-card__inner {
+    transform: perspective(1000px) rotateY(6deg);
+    transition: transform 0.25s ease-out;
+}
+
+    // Caja interna para el contenido textual de la tarjeta
+    .card-content {
+        display: flex;
+        flex-direction: column;
+        flex-wrap: wrap;
+        margin: 1rem;
+        padding: 1rem;
+        background-color: $color-box-bg2;
+        @extend %radio-base;
+    }
+}
+
+/* --- BREAKPOINT DESKTOP (1024px) --- */
+@include desktop {
+  .project-container {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 1rem;
+  }
+}

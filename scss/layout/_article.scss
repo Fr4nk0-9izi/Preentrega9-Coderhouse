@@ -1,0 +1,9 @@
+@use "../base/placeholders" as *;
+
+// Subcontenedor interno con segunda capa de fondo para dar profundidad visual
+article {
+    margin: 1rem;
+    padding: 1rem;
+    background-color: $color-box-bg2;
+    @extend %radio-base;
+}

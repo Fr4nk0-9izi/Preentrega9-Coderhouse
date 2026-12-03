@@ -1,0 +1,83 @@
+@use "../utilities/variables" as *;
+@use "../utilities/mixins" as *;
+@use "../base/placeholders" as *;
+
+// Contenedor general de servicios centrado y con ancho máximo
+.seccion-servicios {
+    margin: 2rem auto;
+    padding: 1rem;
+    max-width: 1200px;
+
+    // Grilla base mobile-first en una columna
+    .servicios-grid {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+        margin-top: 1.5rem;
+    }
+}
+
+// Tarjeta individual para servicios
+.card-servicios {
+    @extend %radio-base;
+    padding: 1.5rem;
+
+    // Contenedor de la imagen dentro de la tarjeta de servicio
+    .card-imagen {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        margin-top: 1rem;
+    }
+}
+/* --- BREAKPOINT DESKTOP (1024px) --- */
+@include desktop {
+  .seccion-servicios .servicios-grid {
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: auto auto;
+    grid-template-areas:
+      "html-card diseno-card"
+      "html-card optimizacion-card";
+  }
+
+  .card-servicios {
+    width: 100%;
+    padding: 2rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    box-sizing: border-box;
+  }
+
+  .card-html {
+    grid-area: html-card;
+    display: flex;
+    width: 100%;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+  }
+
+  .card-texto {
+    width: 100%;
+    text-align: left;
+    gap: 1rem;
+  }
+
+  .card-imagen {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .card-diseno {
+    grid-area: diseno-card;
+  }
+
+  .card-optimizacion {
+    grid-area: optimizacion-card;
+  }
+}

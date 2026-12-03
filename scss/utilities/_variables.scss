@@ -1,0 +1,23 @@
+// Color principal del sitio (Rosa vibrante)
+$color-primary: #8203cb;
+
+// Texto principal y general del cuerpo (Contraste sobre fondo oscuro)
+$color-text-main: #f0f8ff;
+
+// Capas oscuras para degradados del header (disimula el contraste de los enlaces del <nav>)
+$color-gradient-dark: rgb(28 28 28 / 60%);
+
+// Capas para colorear las partes blancas del fondo
+$color-gradient-light: rgba(138, 231, 245, 0.95);
+
+// Fondo semitransparente para contrastar entre las letras y el fondo
+$color-box-bg: rgb(0 0 0 / 40%);
+
+// Color de fondo para textos de segunda jerarquía
+$color-box-bg2: rgba(200, 200, 200, 0.4);
+
+// Color de los enlaces de navegación y subtítulos
+$color-secondary: #fbf1a3;
+
+// Tipografía para el título principal (H1)
+$color-h1: #f7f2f7;

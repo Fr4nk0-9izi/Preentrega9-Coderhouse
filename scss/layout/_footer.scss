@@ -1,0 +1,55 @@
+@use "../utilities/variables" as *;
+@use "../utilities/mixins" as *;
+@use "../base/placeholders" as *;
+
+// Contenedor principal del pie de página en grilla de una columna centrada
+footer {
+    display: grid;
+    grid-template-columns: 1fr;
+    justify-items: center;
+    padding: 2rem 1rem;
+    background-color: $color-box-bg2;
+    @extend %radio-base;
+    margin: 1rem;
+}
+// Enlaces dentro del footer y su estado al pasar el cursor
+.footer-link {
+  color: $color-gradient-light;
+  text-decoration: underline;
+
+  @include efecto-enlace-suave($color-h1);
+}
+
+// Distribución en columna para móviles con separación entre bloques
+.footer-content {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 2rem;
+    width: 100%;
+    justify-items: center;
+    text-align: center;
+}
+
+// Bloque de información interna con espaciado uniforme
+.footer-info {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1rem;
+    justify-items: center;
+}
+
+/* --- BREAKPOINT DESKTOP (1024px) --- */
+@media (min-width: 1024px) {
+  .footer-content {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+    align-items: center;
+    justify-items: center;
+  }
+
+  .footer-info {
+    grid-template-columns: repeat(3, 1fr);
+    text-align: left;
+    justify-items: start;
+  }
+}

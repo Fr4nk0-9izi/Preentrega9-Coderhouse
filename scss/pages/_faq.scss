@@ -1,0 +1,12 @@
+@use "../utilities/variables" as *;
+@use "../utilities/mixins" as *;
+
+// Contenedor general del carrusel de preguntas frecuentes
+#faqCarousel {
+    max-width: 90%;
+    margin: 2rem auto;
+
+    .carousel-content {
+        background-color: $color-box-bg;
+    }
+}

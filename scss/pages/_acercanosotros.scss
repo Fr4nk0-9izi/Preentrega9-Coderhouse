@@ -1,0 +1,8 @@
+@use "../utilities/variables" as *;
+@use "../base/placeholders" as *;
+
+// Variante visual de tarjeta para la página Acerca de nosotros
+.card.card-grunge {
+    color: $color-text-main;
+    @extend %radio-base;
+}

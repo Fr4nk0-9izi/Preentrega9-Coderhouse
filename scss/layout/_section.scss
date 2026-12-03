@@ -1,0 +1,10 @@
+@use "../utilities/variables" as *;
+@use "../base/placeholders" as *;
+
+// Contenedor general de sección con fondo de contraste y bordes redondeados
+section {
+    margin: 1rem;
+    padding: 1rem;
+    background-color: $color-box-bg;
+    @extend %radio-base;
+}

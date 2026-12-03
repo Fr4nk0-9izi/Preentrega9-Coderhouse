@@ -1,0 +1,10 @@
+@keyframes tarjetaEntrada3d {
+  0% {
+    opacity: 0;
+    transform: perspective(1000px) rotateX(10deg) rotateY(-40deg) rotateZ(6deg);
+  }
+  100% {
+    opacity: 1;
+    transform: perspective(1000px) rotateX(0deg) rotateY(6deg) rotateZ(0deg);
+  }
+}
